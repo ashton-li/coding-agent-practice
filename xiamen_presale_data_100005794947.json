@@ -1,0 +1,55 @@
+{
+  "api_info": {
+    "url": "https://fdc.szjj.xm.gov.cn/home/Getzslpmx",
+    "transaction_id": "100005794947",
+    "fetched_at": "2026-02-12T03:22:40.318Z"
+  },
+  "project_info": {
+    "presale_number": "20250032",
+    "project_name": "2024XP07地块学府锦樾(S1号楼,1号楼,S2号楼,2号楼,3号楼,S3-S5号楼,5号楼,S6号楼,6号楼,S7号楼,8号、S9号楼,9号楼,半地下室)",
+    "project_address": "翔安区翔安区石滨路与浦滨西二路交叉口西南侧",
+    "project_district": "翔安区",
+    "developer_name": "厦门贸鸿房地产开发有限公司",
+    "presale_date": "2025-09-12",
+    "approval_date": "2025-12-04T09:16:09",
+    "old_data_flag": false
+  },
+  "housing_data": {
+    "approved_total_units": 1206,
+    "approved_total_area": 80407.78,
+    "approved_residential_units": 580,
+    "approved_residential_area": 61315.41,
+    "available_total_units": 613,
+    "available_total_area": 41136.06,
+    "available_residential_units": 297,
+    "available_residential_area": 31327.4
+  },
+  "building_list": [
+    {
+      "name": "1号楼",
+      "type": "住宅"
+    },
+    {
+      "name": "2号楼",
+      "type": "住宅"
+    },
+    {
+      "name": "3号楼",
+      "type": "住宅"
+    },
+    {
+      "name": "4号楼",
+      "type": "住宅"
+    },
+    {
+      "name": "5号楼",
+      "type": "住宅"
+    }
+  ],
+  "metadata": {
+    "description": null,
+    "created_date": "2026-02-12 11:05:07",
+    "project_start_date": null,
+    "project_end_date": null
+  }
+}
